@@ -1,0 +1,5 @@
+{"text":"Mouth to Mouth, Lipps Inc, Casablanca Records, 1980.","date":"4/3/2024, 10:29:52 PM","timestamp":1712197792146,"likes":0,"_id":"AMoJkNVopbIE8nH7"}
+{"text":"True Blue, Madonna, Boy Toy Inc, 1986.","date":"4/3/2024, 10:30:39 PM","timestamp":1712197839154,"likes":0,"_id":"KmFDPrqTMrOg5lJ1"}
+{"text":"Lime II, Lime, Mantra, 1982.","date":"4/3/2024, 10:30:12 PM","timestamp":1712197812193,"likes":0,"_id":"MbHc56Rpxo3uaUns"}
+{"text":"Fingers, Fingers, RCA, 1979.","date":"4/3/2024, 10:30:19 PM","timestamp":1712197819571,"likes":0,"_id":"t4pnrphPzzAXBCAF"}
+{"text":"Out, Citizen Gang, 1979.","date":"4/3/2024, 10:30:26 PM","timestamp":1712197826497,"likes":0,"_id":"tVnbK1ip933Ss7jV"}
